@@ -1,0 +1,74 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="180dp"
+    android:viewportWidth="160"
+    android:viewportHeight="180">
+
+    <!-- Top Orange Signal Waves -->
+    <path
+        android:strokeColor="@color/trikala_accent_orange"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M65,14 A20,10 0 0,1 95,14" />
+    <path
+        android:strokeColor="@color/trikala_accent_orange"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M55,7 A30,15 0 0,1 105,7" />
+
+    <!-- Outer Shield Frame -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M80,22 L132,40 C132,100 110,135 80,152 C50,135 28,100 28,40 Z" />
+
+    <!-- Shield Inner Background -->
+    <path
+        android:fillColor="#F6F5ED"
+        android:pathData="M80,30 L124,45 C124,96 104,127 80,142 C56,127 36,96 36,45 Z" />
+
+    <!-- Sun in background -->
+    <path
+        android:fillColor="@color/trikala_sun_orange"
+        android:pathData="M80,72 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+
+    <!-- S-Curved Road inside shield -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M60,140 C75,120 70,100 85,85 C95,75 105,70 124,65 C124,96 104,127 80,142 Z" />
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M36,95 C45,100 50,115 65,140 C56,127 36,96 36,45 C36,70 34,85 36,95 Z" />
+    <!-- White center dash stripes on shield road -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,135 L80,125 L84,124 L86,134 Z M86,115 L85,106 L89,105 L90,114 Z M92,98 L92,91 L96,90 L96,97 Z" />
+
+    <!-- Motorcycle / Scooter silhouette left of road -->
+    <!-- Bike Wheels & Body -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M52,108 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M66,108 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Rider body & helmet -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M58,86 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M51,98 C51,91 55,90 60,90 C63,90 65,92 65,98 L51,98 Z" />
+    <!-- Red tail light -->
+    <path
+        android:fillColor="@color/emergency_red"
+        android:pathData="M48,96 h4 v3 h-4 z" />
+
+    <!-- Pedestrian Silhouette right of road -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M112,86 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M107,91 h8 v10 h-2 v12 h-3 v-10 h-1 v10 h-3 v-12 h-2 z" />
+
+</vector>

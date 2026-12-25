@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="260dp"
+    android:viewportWidth="400"
+    android:viewportHeight="260">
+
+    <!-- Soft City Skyline Backdrop -->
+    <path
+        android:fillColor="@color/city_skyline_color"
+        android:pathData="M0,130 h15 v-30 h10 v30 h10 v-45 h15 v45 h8 v-20 h12 v20 h20 v-35 h14 v35 h15 v-15 h10 v15 h35 v-40 h15 v40 h20 v-25 h12 v25 h20 v-50 h15 v50 h25 v-30 h10 v30 h25 v-15 h10 v15 h30 v-40 h15 v40 h54 v130 H0 Z" />
+
+    <!-- Left Trees / Bush Silhouettes -->
+    <path
+        android:fillColor="@color/tree_green_light"
+        android:pathData="M-20,200 C-20,130 40,120 70,160 C80,140 120,150 125,180 C135,170 160,180 165,210 Z" />
+    <path
+        android:fillColor="@color/tree_green_dark"
+        android:pathData="M-10,220 C-10,145 35,140 60,175 C75,150 110,165 115,200 C125,190 145,200 150,230 Z" />
+
+    <!-- Right Trees / Bush Silhouettes -->
+    <path
+        android:fillColor="@color/tree_green_light"
+        android:pathData="M420,200 C420,130 360,120 330,160 C320,140 280,150 275,180 C265,170 240,180 235,210 Z" />
+    <path
+        android:fillColor="@color/tree_green_dark"
+        android:pathData="M410,220 C410,145 365,140 340,175 C325,150 290,165 285,200 C275,190 255,200 250,230 Z" />
+
+    <!-- Green Grass Ground Base -->
+    <path
+        android:fillColor="#88B478"
+        android:pathData="M0,170 Q200,160 400,170 L400,260 L0,260 Z" />
+    <path
+        android:fillColor="#6B9C59"
+        android:pathData="M0,185 Q200,175 400,185 L400,260 L0,260 Z" />
+
+    <!-- Asphalt Road starting from horizon vanishing point -->
+    <path
+        android:fillColor="@color/road_asphalt"
+        android:pathData="M185,172 L215,172 L440,260 L-40,260 Z" />
+
+    <!-- Road Center Dashed Line -->
+    <path
+        android:fillColor="@color/road_stripe"
+        android:pathData="M198,174 L202,174 L204,182 L196,182 Z" />
+    <path
+        android:fillColor="@color/road_stripe"
+        android:pathData="M196,188 L204,188 L207,200 L193,200 Z" />
+    <path
+        android:fillColor="@color/road_stripe"
+        android:pathData="M192,208 L208,208 L212,226 L188,226 Z" />
+    <path
+        android:fillColor="@color/road_stripe"
+        android:pathData="M185,236 L215,236 L220,260 L180,260 Z" />
+
+</vector>

@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="150dp"
+    android:viewportWidth="400"
+    android:viewportHeight="150">
+    <path
+        android:fillColor="@color/sky_cloud_color"
+        android:pathData="M-20,60 C-20,30 20,25 40,40 C55,20 90,25 100,50 C115,40 140,45 145,65 Z" />
+    <path
+        android:fillColor="@color/sky_cloud_color"
+        android:pathData="M260,70 C260,40 295,35 315,50 C330,30 370,35 380,60 C395,50 420,55 425,75 Z" />
+</vector>

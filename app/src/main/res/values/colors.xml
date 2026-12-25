@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Trikala Brand Colors -->
+    <color name="splash_bg">#F6F5ED</color>
+    <color name="trikala_dark_green">#0D382A</color>
+    <color name="trikala_medium_green">#164A38</color>
+    <color name="trikala_accent_orange">#F57C00</color>
+    <color name="trikala_bright_orange">#FF9800</color>
+    <color name="trikala_sun_orange">#FFA726</color>
+
+    <!-- Feature Card Badge Colors -->
+    <color name="mint_circle_bg">#CDEEE3</color>
+    <color name="yellow_circle_bg">#FDE58B</color>
+    <color name="icon_dark">#0D382A</color>
+    <color name="emergency_red">#E53935</color>
+    <color name="divider_color">#D0D5CE</color>
+
+    <!-- Landscape Colors -->
+    <color name="sky_cloud_color">#E8EDE6</color>
+    <color name="city_skyline_color">#D2E0D4</color>
+    <color name="tree_green_dark">#406D44</color>
+    <color name="tree_green_light">#7DA56B</color>
+    <color name="road_asphalt">#3D4A47</color>
+    <color name="road_stripe">#FFFFFF</color>
+
+    <!-- Loading Capsule -->
+    <color name="loading_capsule_bg">#0C3829</color>
+    <color name="loading_capsule_stroke">#2C5D4B</color>
+    <color name="loading_text">#E8F5E9</color>
+</resources>

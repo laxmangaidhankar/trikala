@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trikala</string>
+    <string name="splash_tagline">A SAFER ROAD, BEFORE THE COLLISION.</string>
+    <string name="vehicle_guard">Vehicle\nGuard</string>
+    <string name="pedestrian_guard">Pedestrian\nGuard</string>
+    <string name="emergency_guard">Emergency\nGuard</string>
+    <string name="initializing_safety_network">Initializing Safety Network…</string>
+</resources>

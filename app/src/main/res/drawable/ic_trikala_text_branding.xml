@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="44dp"
+    android:viewportWidth="280"
+    android:viewportHeight="44">
+
+    <!-- T -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M2,4 h32 v8 h-11 v30 h-10 v-30 h-11 Z" />
+
+    <!-- R -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M40,4 h20 c7,0 12,4 12,11 c0,5 -3,9 -8,10 l9,17 h-11 l-8,-15 h-4 v15 h-10 Z M50,12 v9 h9 c3,0 5,-2 5,-4.5 C64,14 62,12 59,12 Z" />
+
+    <!-- I -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M78,4 h10 v38 h-10 Z" />
+
+    <!-- K -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M94,4 h10 v15 l14,-15 h13 l-16,17 l17,21 h-13 l-15,-18 v18 h-10 Z" />
+
+    <!-- A (First) -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M148,4 h12 l16,38 h-11 l-3,-8 h-16 l-3,8 h-11 Z M151,26 h10 l-5,-14 Z" />
+
+    <!-- L -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M182,4 h10 v30 h20 v8 h-30 Z" />
+
+    <!-- A (Second - with Orange Triangle accent inside) -->
+    <path
+        android:fillColor="@color/trikala_dark_green"
+        android:pathData="M218,4 h12 l18,38 h-11 l-3,-8 h-17 l-3,8 h-11 Z M222,26 h11 l-5,-14 Z" />
+
+    <!-- Orange accent triangle inside/below second A -->
+    <path
+        android:fillColor="@color/trikala_accent_orange"
+        android:pathData="M222,42 L228,28 L234,42 Z" />
+
+</vector>
