@@ -50,41 +50,9 @@
                 app:layout_constraintTop_toTopOf="parent">
 
                 <!-- Trikala Shield Logo -->
-                <ImageView
-                    android:id="@+id/img_logo_shield"
-                    android:layout_width="100dp"
-                    android:layout_height="110dp"
-                    android:contentDescription="@string/app_name"
-                    android:src="@drawable/ic_trikala_shield_logo" />
 
-                <!-- TRIKALA Text Wordmark -->
-                <ImageView
-                    android:id="@+id/img_text_logo"
-                    android:layout_width="190dp"
-                    android:layout_height="28dp"
-                    android:layout_marginTop="6dp"
-                    android:contentDescription="@string/app_name"
-                    android:src="@drawable/ic_trikala_text_branding" />
-
-                <!-- Tagline -->
-                <TextView
-                    android:id="@+id/tv_tagline"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:letterSpacing="0.04"
-                    android:text="@string/splash_tagline"
-                    android:textColor="@color/trikala_dark_green"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
 
                 <!-- Orange Accent Line Divider -->
-                <View
-                    android:id="@+id/view_orange_divider"
-                    android:layout_width="110dp"
-                    android:layout_height="2.5dp"
-                    android:layout_marginTop="6dp"
-                    android:background="@drawable/ic_orange_line_divider" />
 
             </LinearLayout>
 

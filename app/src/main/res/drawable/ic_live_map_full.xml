@@ -1,0 +1,93 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="340dp"
+    android:height="180dp"
+    android:viewportWidth="340"
+    android:viewportHeight="180">
+
+    <!-- Map Grass Background -->
+    <path
+        android:fillColor="#E0F2E9"
+        android:pathData="M0,0h340v180H0z"/>
+
+    <!-- River / Water stream -->
+    <path
+        android:strokeColor="#81D4FA"
+        android:strokeWidth="14"
+        android:pathData="M240,-10 C260,60 250,110 350,150"/>
+
+    <!-- Main Road 1 (Horizontal) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="32"
+        android:pathData="M-10,90L350,90"/>
+
+    <path
+        android:strokeColor="#455A64"
+        android:strokeWidth="24"
+        android:pathData="M-10,90L350,90"/>
+
+    <!-- Main Road 2 (Vertical Intersection) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="28"
+        android:pathData="M160,-10L160,190"/>
+
+    <path
+        android:strokeColor="#455A64"
+        android:strokeWidth="20"
+        android:pathData="M160,-10L160,190"/>
+
+    <!-- Center Road Lines -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="2"
+        android:pathData="M-10,90L350,90"/>
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M160,-10L160,190"/>
+
+    <!-- Zebra Crossing Stripes at Intersection -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M148,72 L148,108 M153,72 L153,108 M158,72 L158,108 M163,72 L163,108 M168,72 L168,108 M173,72 L173,108"/>
+
+    <!-- Pedestrian Location Pulse Outer Ring -->
+    <path
+        android:fillColor="#4D0288D1"
+        android:pathData="M160,90 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0"/>
+
+    <path
+        android:fillColor="#800288D1"
+        android:pathData="M160,90 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"/>
+
+    <!-- Pedestrian Blue Location Dot Pin -->
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M160,90 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,90 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+
+    <!-- Approaching Vehicle 1 (Motorcycle / Bike icon) on Left Road -->
+    <path
+        android:fillColor="@color/trikala_accent_orange"
+        android:pathData="M70,90 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0"/>
+
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M66,85 h8 v10 h-8 z"/>
+
+    <!-- Approaching Vehicle 2 (Car) on Top Road -->
+    <path
+        android:fillColor="@color/emergency_red"
+        android:pathData="M160,35 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0"/>
+
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M156,31 h8 v8 h-8 z"/>
+
+</vector>

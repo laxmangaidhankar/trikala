@@ -49,7 +49,7 @@
     <string name="safety_alert">Safety Alert</string>
     <string name="safety_alert_desc">Heavy traffic near Main Market.</string>
     <string name="nav_home">Home</string>
-    <string name="nav_stats">Stats</string>
+    <string name="nav_stats">Live Traffic</string>
     <string name="nav_safety">Safety</string>
     <string name="nav_settings">Settings</string>
 
@@ -64,4 +64,15 @@
     <string name="location_accuracy">Location accuracy: ±12 m</string>
     <string name="ive_crossed">I\'ve crossed</string>
     <string name="sos_emergency">SOS</string>
+
+    <!-- Live Traffic & Safety Radar Strings -->
+    <string name="live_traffic_radar_title">Live Traffic &amp; Safety Radar</string>
+    <string name="gps_status_live">GPS: Active (±8 m) • 3 Vehicles Near</string>
+    <string name="low_risk_safe">● Low Risk • Safe to Cross</string>
+    <string name="caution_approaching">● Caution • Vehicle Approaching</string>
+    <string name="approaching_vehicle_telemetry">Nearest Approaching Vehicle</string>
+    <string name="vehicle_speed_distance">Distance: 45 m | Speed: 32 km/h | ETA: ~5s</string>
+    <string name="start_crossing_check">Start Crossing Check</string>
+    <string name="voice_alerts_on">Voice Alerts: ON</string>
+    <string name="hazard_alert_near">Hazard: Blind Curve 60m Ahead</string>
 </resources>
