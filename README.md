@@ -1,5 +1,5 @@
 
-<img src="docs/images/banner.svg" alt="Trikala" width="720"/>
+<img src="banner.svg" alt="Trikala" width="720"/>
 
 # TRIKALA — Intelligent Road Safety & Collision Prevention Platform
 
