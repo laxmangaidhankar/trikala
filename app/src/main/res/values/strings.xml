@@ -6,4 +6,20 @@
     <string name="pedestrian_guard">Pedestrian\nGuard</string>
     <string name="emergency_guard">Emergency\nGuard</string>
     <string name="initializing_safety_network">Initializing Safety Network…</string>
+
+    <!-- Registration Page Strings -->
+    <string name="join_safety_network">Join the Safety Network</string>
+    <string name="create_account_subtitle">Create your account and make every journey safer.</string>
+    <string name="full_name">Full Name</string>
+    <string name="country_code">+91</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="select_user_mode">Select Your User Mode</string>
+    <string name="mode_driver">Driver</string>
+    <string name="mode_pedestrian">Pedestrian</string>
+    <string name="mode_both">Both</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login">Login</string>
 </resources>

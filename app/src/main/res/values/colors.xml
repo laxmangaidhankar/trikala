@@ -18,6 +18,24 @@
     <color name="emergency_red">#E53935</color>
     <color name="divider_color">#D0D5CE</color>
 
+    <!-- Registration & Input Colors -->
+    <color name="input_field_bg">#FAF9F5</color>
+    <color name="input_field_border">#D0D5CE</color>
+    <color name="input_field_border_focus">#0D382A</color>
+    <color name="input_hint_color">#8E968D</color>
+    <color name="input_icon_tint">#0D382A</color>
+
+    <!-- Mode Card Colors -->
+    <color name="mode_unselected_bg">#FAF9F5</color>
+    <color name="mode_unselected_border">#D0D5CE</color>
+    <color name="mode_selected_bg">#0D382A</color>
+    <color name="mode_selected_border">#F57C00</color>
+
+    <!-- Button Colors -->
+    <color name="btn_primary_bg">#0D382A</color>
+    <color name="btn_secondary_border">#0D382A</color>
+    <color name="btn_secondary_bg">#FAF9F5</color>
+
     <!-- Landscape Colors -->
     <color name="sky_cloud_color">#E8EDE6</color>
     <color name="city_skyline_color">#D2E0D4</color>
