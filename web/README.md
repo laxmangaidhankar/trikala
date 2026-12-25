@@ -2,6 +2,13 @@
 
 Responsive React landing page and interactive road-safety concept demo, built with Vite.
 
+## Project structure
+
+- `src/main.jsx` mounts the app; `src/App.jsx` composes the page and shares scenario state.
+- `src/components/` contains reusable navigation, hero, map, prototype, and page-section components.
+- `src/data/content.js` holds the page's scenario, feature, process, and prototype content.
+- `src/styles.css` contains the shared responsive design system and component styles.
+
 ## Run locally
 
 ```sh
