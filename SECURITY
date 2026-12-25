@@ -1,0 +1,175 @@
+# Security Policy – TRIKALA (त्रिकला)
+
+TRIKALA is a software-based road safety initiative designed to improve pedestrian protection, driver awareness, traffic communication, and road hazard reporting.
+
+Security and privacy are essential to the project because TRIKALA may process sensitive information such as user accounts, location data, traffic reports, and safety-related notifications.
+
+As the creator and maintainer, I am committed to addressing security vulnerabilities responsibly and protecting users from unauthorized access, data exposure, and misuse of the application.
+
+---
+
+## 1. Supported Versions
+
+TRIKALA is currently under active development. Security updates are primarily focused on the latest development version.
+
+| Version | Security Support |
+|---|---|
+| Latest development version (`main`) | Supported |
+| Older development builds | Not guaranteed |
+| Discontinued prototypes | Unsupported |
+
+Security fixes will be prioritized for the latest maintained version.
+
+---
+
+## 2. Reporting a Vulnerability
+
+**Do not publicly disclose suspected security vulnerabilities, exposed credentials, personal information, or sensitive location data through GitHub Issues or Discussions.**
+
+If you discover a security vulnerability, please report it privately.
+
+### Reporting Channels
+
+- **GitHub Private Vulnerability Reporting:** Use the repository's Security tab and submit a private vulnerability report if the feature is enabled.
+- **Email:** [Your security contact email]
+
+Please include the following information:
+
+1. **Affected Component:** Identify the affected application, API, authentication system, database, or service.
+2. **Vulnerability Description:** Explain the issue and its potential impact.
+3. **Reproduction Steps:** Provide clear steps to reproduce the vulnerability using synthetic test data.
+4. **Impact Assessment:** Explain whether the issue affects user privacy, location information, authentication, application availability, or road-safety functionality.
+5. **Suggested Mitigation:** If possible, provide recommendations for resolving the issue.
+
+Please do not include real users' personal information, identifiable accident imagery, private location histories, or authentication credentials in your report.
+
+---
+
+## 3. Vulnerability Severity & Response
+
+Security reports will be reviewed and prioritized according to their potential impact.
+
+| Severity | Examples | Priority |
+|---|---|---|
+| Critical | Unauthorized access to sensitive user data, account takeover, large-scale location data exposure | Immediate attention |
+| High | Authentication bypass, unauthorized API access, manipulation of safety alerts | High |
+| Medium | Insecure configurations, insufficient access controls, dependency vulnerabilities | Planned remediation |
+| Low | Minor information disclosure, security header improvements, documentation issues | Routine remediation |
+
+Response and remediation timelines depend on the severity, reproducibility, and complexity of the reported vulnerability.
+
+No fixed response-time or resolution SLA is guaranteed.
+
+---
+
+## 4. Security & Privacy Principles
+
+TRIKALA follows these security principles throughout development.
+
+### 4.1 Location Privacy
+
+- Collect location information only when required for an explicitly requested feature.
+- Avoid unnecessary storage of historical location information.
+- Restrict access to location-related information.
+- Do not expose a pedestrian's or driver's precise location to unauthorized users.
+- Handle location permissions transparently.
+
+### 4.2 Authentication & Authorization
+
+- Protect user accounts and authentication credentials.
+- Never store passwords in plaintext.
+- Validate authorization on the server side.
+- Prevent unauthorized access to user-specific resources.
+- Apply appropriate session and token security practices.
+
+### 4.3 API & Database Security
+
+- Validate and sanitize incoming requests.
+- Use parameterized database queries where applicable.
+- Restrict access to sensitive API endpoints.
+- Apply appropriate rate limiting to prevent abuse.
+- Avoid exposing internal errors, database details, or secrets in API responses.
+
+### 4.4 Traffic & Hazard Report Integrity
+
+- Treat user-submitted traffic and hazard reports as unverified until appropriately validated.
+- Prevent unauthorized modification of submitted reports.
+- Implement appropriate controls against spam, duplicate reports, and malicious submissions.
+- Clearly distinguish reported hazards from independently verified information.
+
+### 4.5 Application Safety
+
+- Account for GPS inaccuracies and network interruptions.
+- Handle delayed, duplicated, or unavailable notifications.
+- Never represent experimental hazard detection as guaranteed protection.
+- Avoid application interactions that distract drivers or pedestrians.
+- Ensure failure of an application feature does not create a misleading impression of road safety.
+
+### 4.6 Secrets & Configuration Management
+
+- Never commit API keys, database passwords, authentication tokens, or private credentials.
+- Keep sensitive configuration in environment variables.
+- Maintain a sanitized `.env.example` file.
+- Rotate exposed credentials immediately.
+- Restrict production credentials and administrative access.
+
+---
+
+## 5. Security Development Practices
+
+The project aims to follow responsible development practices, including:
+
+- Reviewing dependencies and addressing known vulnerabilities.
+- Keeping frameworks and packages reasonably up to date.
+- Validating user inputs on both client and server sides.
+- Using HTTPS for production communication.
+- Restricting database and API permissions.
+- Avoiding unnecessary collection of personal information.
+- Testing authentication, authorization, and input-validation behavior.
+- Reviewing security-sensitive changes before merging them.
+
+Automated security checks may be introduced as the project develops.
+
+---
+
+## 6. Responsible Disclosure
+
+Responsible security research is welcomed.
+
+Researchers and contributors are requested to:
+
+- Test only systems and environments they own or have explicit authorization to assess.
+- Use synthetic data instead of real pedestrian, driver, or accident-related information.
+- Avoid accessing, modifying, or disclosing other users' information.
+- Avoid denial-of-service testing against live services.
+- Give the maintainer reasonable time to investigate and address reported vulnerabilities before public disclosure.
+
+The project maintainer will review valid reports and work towards appropriate remediation.
+
+---
+
+## 7. Safety Disclaimer
+
+TRIKALA is an experimental software-based road-safety project.
+
+It is intended to support road-user awareness and communication. It does not replace traffic regulations, certified traffic-control infrastructure, emergency services, or human judgment.
+
+Users should never rely exclusively on TRIKALA for decisions involving immediate physical safety.
+
+---
+
+## 8. Contact
+
+For security-related concerns, please contact the project maintainer through:
+
+- **GitHub:** https://github.com/laxmangaidhankar
+- **Private Vulnerability Reporting:** Repository Security tab, if enabled.
+- **Email:** laxmangaidhankar44@gmail.com
+
+Please use private communication for sensitive security reports.
+
+---
+
+**Maintained by the TRIKALA Project Creator.**
+
+Building safer roads through responsible technology.
