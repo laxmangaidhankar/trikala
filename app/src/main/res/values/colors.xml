@@ -35,6 +35,8 @@
     <color name="btn_primary_bg">#0D382A</color>
     <color name="btn_secondary_border">#0D382A</color>
     <color name="btn_secondary_bg">#FAF9F5</color>
+    <color name="btn_otp_border">#0D382A</color>
+    <color name="btn_otp_bg">#EAEFEA</color>
 
     <!-- Landscape Colors -->
     <color name="sky_cloud_color">#E8EDE6</color>
