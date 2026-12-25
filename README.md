@@ -12,7 +12,7 @@ Built for **IIT Madras CoERS & RBG Labs Road Safety Hackathon 2027**
 
 **Theme:** Protecting Two-Wheeler Riders and Pedestrians
 
-[Live Demo](https://trikalaaa.vercel.app/) · [GitHub Repository](https://github.com/laxmangaidhankar/trikala/) · [Demo Video](https://drive.google.com/file/d/1KbTimsFD1SLkV0YkkwGpqr531vpFGmR9/view?usp=sharing) · [Pitch Deck](YOUR_PITCH_DECK_URL)
+[Live Demo](https://trikalaaa.vercel.app/) · [GitHub Repository](https://github.com/laxmangaidhankar/trikala/) · [Demo Video](https://drive.google.com/file/d/1KbTimsFD1SLkV0YkkwGpqr531vpFGmR9/view?usp=sharing) · [Pitch Deck](https://drive.google.com/file/d/1hCc4xLzlQCmfZTRAbxGJcKGSXHKmWGdB/view?usp=sharing)
 
 ---
 
