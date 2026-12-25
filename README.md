@@ -1,3 +1,6 @@
+
+<img src="docs/images/banner.svg" alt="Trikala" width="720"/>
+
 # TRIKALA — Intelligent Road Safety & Collision Prevention Platform
 
 **SEE THE DANGER. PREVENT THE ACCIDENT.**
@@ -8,7 +11,7 @@ Built for **IIT Madras CoERS & RBG Labs Road Safety Hackathon 2027**
 
 **Theme:** Protecting Two-Wheeler Riders and Pedestrians
 
-[Live Demo](https://trikalaaa.vercel.app/) · [GitHub Repository](https://github.com/laxmangaidhankar/trikala/) · [Demo Video](YOUR_VIDEO_URL) · [Pitch Deck](YOUR_PITCH_DECK_URL)
+[Live Demo](https://trikalaaa.vercel.app/) · [GitHub Repository](https://github.com/laxmangaidhankar/trikala/) · [Demo Video](https://drive.google.com/file/d/1KbTimsFD1SLkV0YkkwGpqr531vpFGmR9/view?usp=sharing) · [Pitch Deck](YOUR_PITCH_DECK_URL)
 
 ---
 
