@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="40dp"
+    android:viewportWidth="60"
+    android:viewportHeight="40">
+
+    <!-- Outer Speedometer Arc background -->
+    <path
+        android:strokeColor="#E0E6DF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M8,35 A24,24 0 0,1 52,35"/>
+
+    <!-- Green to Orange Arc Progress -->
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M8,35 A24,24 0 0,1 30,8"/>
+
+    <path
+        android:strokeColor="#FFA726"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M30,8 A24,24 0 0,1 46,20"/>
+
+</vector>

@@ -1,0 +1,90 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="200dp"
+    android:viewportWidth="360"
+    android:viewportHeight="200">
+
+    <!-- Map Base Grass Background -->
+    <path
+        android:fillColor="#E6F2EB"
+        android:pathData="M0,0h360v200H0z"/>
+
+    <!-- River on Right -->
+    <path
+        android:strokeColor="#81D4FA"
+        android:strokeWidth="28"
+        android:pathData="M290,-10 C320,60 300,140 370,190"/>
+
+    <!-- City Blocks / Streets Background Grid -->
+    <path
+        android:fillColor="#D8EADF"
+        android:pathData="M20,20h60v50H20z M100,20h80v50H100z M200,20h60v40H200z M20,90h50v50H20z M90,120h70v50H90z M180,120h70v50H180z"/>
+
+    <!-- Minor White Roads -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="10"
+        android:pathData="M0,80h360 M90,0v200 M190,0v200 M0,150h360 M40,0 L180,200"/>
+
+    <!-- Main Active Blue Navigation Route Track -->
+    <path
+        android:strokeColor="#2979FF"
+        android:strokeWidth="14"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M180,200 L180,90 C180,70 170,40 160,-10"/>
+
+    <!-- Current Vehicle Location Icon (Blue Car inside Pulse Ring) -->
+    <path
+        android:fillColor="#332979FF"
+        android:pathData="M180,90 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0"/>
+
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M180,90 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M176,84 h8 v12 h-8 z"/>
+
+    <!-- Pedestrian Pill Callout (~90m) -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:strokeColor="#FFE0B2"
+        android:strokeWidth="1"
+        android:pathData="M100,82 h50 v16 h-50 z"/>
+
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M106,86 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 M103,91 h6 v5 h-6 z"/>
+
+    <!-- Nearby Vehicle Callout (~180m, 62 km/h) -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:strokeColor="#BBDEFB"
+        android:strokeWidth="1"
+        android:pathData="M210,68 h65 v18 h-65 z"/>
+
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M216,73 h8 v8 h-8 z"/>
+
+    <!-- Accident Zone Alert Top Road (~320m) -->
+    <path
+        android:fillColor="#FFEBEE"
+        android:pathData="M160,25 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"/>
+
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M156,22 h8 v6 h-8 z"/>
+
+    <!-- Road Hazard Pill (~250m) -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M210,115 h70 v16 h-70 z"/>
+
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M214,120 L220,129 L208,129 Z"/>
+
+</vector>

@@ -75,4 +75,28 @@
     <string name="start_crossing_check">Start Crossing Check</string>
     <string name="voice_alerts_on">Voice Alerts: ON</string>
     <string name="hazard_alert_near">Hazard: Blind Curve 60m Ahead</string>
+
+    <!-- Driver Safety Strings -->
+    <string name="driver_safety">Driver Safety</string>
+    <string name="driver_safety_subtitle">Real-Time Monitoring for a Safer Journey</string>
+    <string name="active">Active</string>
+    <string name="current_speed">Current Speed</string>
+    <string name="speed_unit">km/h</string>
+    <string name="speed_value">42</string>
+    <string name="gps_locked">Locked</string>
+    <string name="monitoring_on">On</string>
+    <string name="collision_risk">Collision Risk</string>
+    <string name="caution">Caution</string>
+    <string name="keep_alert">Keep Alert!</string>
+    <string name="collision_risk_detected">Collision Risk Detected!</string>
+    <string name="vehicle_approaching_behind">Vehicle approaching from behind.</string>
+    <string name="high_risk">High Risk</string>
+    <string name="start_drive_monitoring">Start Drive\nMonitoring</string>
+    <string name="vehicle_breakdown">Vehicle\nBreakdown</string>
+    <string name="emergency_sos_action">Emergency\nSOS</string>
+    <string name="share_live_location">Share Live\nLocation</string>
+    <string name="route_safety">Route Safety</string>
+    <string name="good_conditions_route">Good conditions • 12 km ahead</string>
+    <string name="more">More</string>
+    <string name="nav_driver_safety">Driver Safety</string>
 </resources>

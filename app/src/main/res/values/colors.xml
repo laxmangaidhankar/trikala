@@ -44,13 +44,16 @@
     <color name="hero_banner_start">#E6F5EC</color>
     <color name="hero_banner_end">#D4ECE0</color>
 
-    <!-- Pedestrian Guard Colors -->
+    <!-- Pedestrian & Driver Safety Colors -->
     <color name="caution_card_bg">#FFF8E1</color>
     <color name="caution_card_border">#FFE082</color>
     <color name="sos_red_bg">#E53935</color>
     <color name="sos_red_border">#B71C1C</color>
     <color name="crossed_green_bg">#E8F5E9</color>
     <color name="crossed_green_border">#2E7D32</color>
+    <color name="high_risk_bg">#FFEBEE</color>
+    <color name="high_risk_border">#FFCDD2</color>
+    <color name="high_risk_text">#D32F2F</color>
 
     <!-- Mode Card Colors -->
     <color name="mode_unselected_bg">#FAF9F5</color>
