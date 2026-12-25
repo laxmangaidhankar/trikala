@@ -30,4 +30,38 @@
     <string name="forgot_password">Forgot Password?</string>
     <string name="login_with_otp">Login with OTP</string>
     <string name="dont_have_account">Don\'t have an account?</string>
+
+    <!-- Home Screen Strings -->
+    <string name="drive_safe_walk_safe">Drive Safe.\nWalk Safe.</string>
+    <string name="together_safer_tomorrow">Together for a\nsafer tomorrow.</string>
+    <string name="safe_zone_title">You\'re in a Safe Zone!</string>
+    <string name="safe_zone_subtitle">Keep following traffic rules.</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="see_all">See All</string>
+    <string name="report_hazard">Report\nHazard</string>
+    <string name="view_alerts">View\nAlerts</string>
+    <string name="check_traffic">Check\nTraffic</string>
+    <string name="safety_tips">Safety\nTips</string>
+    <string name="live_traffic">Live Traffic</string>
+    <string name="live">Live</string>
+    <string name="traffic_smooth">Traffic Smooth</string>
+    <string name="traffic_smooth_desc">No major delays\non your route.</string>
+    <string name="safety_alert">Safety Alert</string>
+    <string name="safety_alert_desc">Heavy traffic near Main Market.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_safety">Safety</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Pedestrian Guard / Crossing Alert Strings -->
+    <string name="pedestrian_guard_title">Pedestrian Guard</string>
+    <string name="crossing_alert">Crossing Alert</string>
+    <string name="look_both_ways">Look both ways.</string>
+    <string name="app_warning_disclaimer">This app cannot see all vehicles.</string>
+    <string name="alert_riders">ALERT RIDERS</string>
+    <string name="i_want_to_cross">I want to cross</string>
+    <string name="connected_riders_warned">Connected riders warned: 0</string>
+    <string name="location_accuracy">Location accuracy: ±12 m</string>
+    <string name="ive_crossed">I\'ve crossed</string>
+    <string name="sos_emergency">SOS</string>
 </resources>

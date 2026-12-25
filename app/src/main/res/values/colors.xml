@@ -25,6 +25,33 @@
     <color name="input_hint_color">#8E968D</color>
     <color name="input_icon_tint">#0D382A</color>
 
+    <!-- Home Screen Specific Colors -->
+    <color name="safe_zone_bg">#E2F4EC</color>
+    <color name="safe_zone_border">#A5D6A7</color>
+    <color name="safe_zone_green">#1B5E20</color>
+    <color name="alert_orange_bg">#FFF0E0</color>
+    <color name="alert_orange_border">#FFE0B2</color>
+    <color name="alert_orange_text">#E65100</color>
+    <color name="badge_live_bg">#D7F3E3</color>
+    <color name="badge_live_green">#2E7D32</color>
+    <color name="card_quick_bg">#E7F5F0</color>
+    <color name="card_quick_border">#C8E6C9</color>
+    <color name="card_white_bg">#FFFFFF</color>
+    <color name="card_white_border">#E0E6DF</color>
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="nav_item_selected">#0D382A</color>
+    <color name="nav_item_unselected">#546E7A</color>
+    <color name="hero_banner_start">#E6F5EC</color>
+    <color name="hero_banner_end">#D4ECE0</color>
+
+    <!-- Pedestrian Guard Colors -->
+    <color name="caution_card_bg">#FFF8E1</color>
+    <color name="caution_card_border">#FFE082</color>
+    <color name="sos_red_bg">#E53935</color>
+    <color name="sos_red_border">#B71C1C</color>
+    <color name="crossed_green_bg">#E8F5E9</color>
+    <color name="crossed_green_border">#2E7D32</color>
+
     <!-- Mode Card Colors -->
     <color name="mode_unselected_bg">#FAF9F5</color>
     <color name="mode_unselected_border">#D0D5CE</color>

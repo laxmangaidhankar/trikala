@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="90dp"
+    android:viewportWidth="150"
+    android:viewportHeight="90">
+
+    <!-- Map Background -->
+    <path
+        android:fillColor="#E6F2EB"
+        android:pathData="M0,0h150v90H0z"/>
+
+    <!-- Map Roads -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="12"
+        android:pathData="M-10,30L160,30M40,-10L40,100M110,-10L110,100M-10,70L160,70"/>
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="8"
+        android:pathData="M-10,10L160,80"/>
+
+    <!-- Blue River / Stream -->
+    <path
+        android:strokeColor="#74C0FC"
+        android:strokeWidth="7"
+        android:pathData="M105,-10 C120,30 115,50 160,75"/>
+
+    <!-- Orange Navigation Location Arrow Pin -->
+    <path
+        android:fillColor="@color/trikala_accent_orange"
+        android:pathData="M52,38 L68,48 L56,52 L50,66 Z"/>
+
+</vector>
