@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import appApk from '../../apk/Trikala.apk?url';
 import Brand from './Brand.jsx';
 import Icon from './Icon.jsx';
 
@@ -13,7 +14,7 @@ const navGroups = [
   },
   {
     label: 'Resources',
-    links: [['Interactive demo', '#simulator'], ['Android app', '#app']],
+    links: [['Interactive demo', '#simulator'], ['Download Android APK', appApk, 'Trikala.apk']],
   },
   {
     label: 'Company',
@@ -83,13 +84,13 @@ export default function SiteHeader() {
                   {group.label}<Icon name="chevron" size={13} />
                 </button>
                 <div className="nav-dropdown-menu" aria-hidden={openNavGroup !== group.label}>
-                  {group.links.map(([label, href]) => <a key={label} href={href} tabIndex={openNavGroup === group.label ? 0 : -1} onClick={closeNavigation}>{label}</a>)}
+                  {group.links.map(([label, href, download]) => <a key={label} href={href} download={download || undefined} tabIndex={openNavGroup === group.label ? 0 : -1} onClick={closeNavigation}>{label}</a>)}
                 </div>
               </div>
             ) : <a className="nav-direct-link" key={group.label} href={group.href} onClick={closeNavigation}>{group.label}</a>)}
           </nav>
           <div className="header-actions">
-            <a className="header-app-link" href="#app" onClick={closeNavigation}>Android app</a>
+            <a className="header-app-link" href={appApk} download="Trikala.apk" onClick={closeNavigation}>Download APK</a>
             <a className="header-cta" href="#simulator" onClick={closeNavigation}>Launch live demo <Icon name="arrow" size={15} /></a>
           </div>
         </div>

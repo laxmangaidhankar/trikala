@@ -1,3 +1,10 @@
+import crossingImage from '../../images/cross.png';
+import homeImage from '../../images/home.png';
+import liveTrafficImage from '../../images/livetraffic.png';
+import loginImage from '../../images/login.png';
+import registrationImage from '../../images/registration.png';
+import splashImage from '../../images/splash.png';
+
 export const scenarios = [
   {
     id: 'braking',
@@ -77,11 +84,58 @@ export const steps = [
 ];
 
 export const prototypes = [
-  { id: 'driver', number: '01', title: 'Driver safety', detail: 'A live journey view with risk indicators, vehicle status, and quick safety actions.', icon: 'car' },
-  { id: 'home', number: '02', title: 'Home dashboard', detail: 'A friendly starting point for traffic awareness, hazard reports, and safer journeys.', icon: 'radar' },
-  { id: 'signup', number: '03', title: 'Create account', detail: 'A clear onboarding flow that lets drivers and pedestrians set up their safety profile.', icon: 'check' },
-  { id: 'traffic', number: '04', title: 'Live traffic', detail: 'A focused road view for approaching vehicles, crossing checks, and hazard alerts.', icon: 'pin' },
-  { id: 'login', number: '05', title: 'Welcome back', detail: 'A simple sign-in experience with mobile, email, and OTP entry points.', icon: 'shield' },
-  { id: 'splash', number: '06', title: 'Safety network', detail: 'The TRIKALA opening screen introduces vehicle, pedestrian, and emergency safety.', icon: 'sparkle' },
-  { id: 'crossing', number: '07', title: 'Crossing alert', detail: 'A pedestrian crossing flow designed to alert nearby riders and confirm safe crossing.', icon: 'warning' },
+  {
+    id: 'splash',
+    number: '01',
+    title: 'Safety network',
+    detail: 'The TRIKALA opening screen introduces vehicle, pedestrian, and emergency safety.',
+    icon: 'sparkle',
+    image: splashImage,
+    alt: 'Original TRIKALA safety-network splash screen',
+  },
+  {
+    id: 'home',
+    number: '02',
+    title: 'Home dashboard',
+    detail: 'A friendly starting point for traffic awareness, hazard reports, and safer journeys.',
+    icon: 'radar',
+    image: homeImage,
+    alt: 'Original TRIKALA home dashboard with quick actions and a live traffic preview',
+  },
+  {
+    id: 'registration',
+    number: '03',
+    title: 'Create account',
+    detail: 'A clear onboarding flow for drivers and pedestrians to set up a safety profile.',
+    icon: 'check',
+    image: registrationImage,
+    alt: 'Original TRIKALA account registration screen',
+  },
+  {
+    id: 'livetraffic',
+    number: '04',
+    title: 'Live traffic',
+    detail: 'A road view for approaching vehicles, crossing checks, and hazard alerts.',
+    icon: 'pin',
+    image: liveTrafficImage,
+    alt: 'Original TRIKALA live traffic and safety radar screen',
+  },
+  {
+    id: 'login',
+    number: '05',
+    title: 'Welcome back',
+    detail: 'A simple sign-in experience with mobile, email, and OTP entry points.',
+    icon: 'shield',
+    image: loginImage,
+    alt: 'Original TRIKALA login screen with mobile, email, and OTP options',
+  },
+  {
+    id: 'cross',
+    number: '06',
+    title: 'Crossing alert',
+    detail: 'A pedestrian crossing flow designed to alert nearby riders and confirm a safe crossing.',
+    icon: 'warning',
+    image: crossingImage,
+    alt: 'Original TRIKALA pedestrian crossing alert screen',
+  },
 ];

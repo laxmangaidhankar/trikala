@@ -41,9 +41,7 @@ button { color: inherit; }
 .site-header { position: sticky; z-index: 20; top: 0; color: #eff4e9; background: rgba(7, 27, 25, .95); border-bottom: 1px solid rgba(238, 246, 224, .1); backdrop-filter: blur(18px); }
 .header-inner { display: flex; align-items: center; width: min(1280px, calc(100% - 80px)); height: 76px; margin: auto; }
 .brand { display: inline-flex; align-items: center; gap: 10px; flex: 0 0 auto; }
-.brand-mark { position: relative; display: inline-grid; width: 31px; height: 35px; flex: 0 0 auto; place-items: center; background: var(--green); clip-path: polygon(50% 0, 93% 15%, 88% 70%, 50% 100%, 12% 70%, 7% 15%); }
-.brand-mark::before { position: absolute; width: 20px; height: 24px; content: ''; border: 1.4px solid #244633; clip-path: polygon(50% 0, 93% 15%, 88% 70%, 50% 100%, 12% 70%, 7% 15%); }
-.brand-mark > span { z-index: 1; width: 2px; height: 15px; background: #214431; border-radius: 3px; }
+.brand-logo { display: block; width: 42px; height: 42px; flex: 0 0 auto; object-fit: contain; border-radius: 8px; }
 .brand-name { color: #f1f6e8; font-family: var(--display); font-size: 17px; font-weight: 700; letter-spacing: 1.25px; }
 .brand-period { color: var(--green); }
 .brand-tagline { margin-left: 18px; padding-left: 18px; color: #92a79a; border-left: 1px solid #30453d; font-family: var(--mono); font-size: 9px; letter-spacing: 1.2px; }
@@ -325,7 +323,6 @@ button { color: inherit; }
 .wheel-orbit-one { width: 70%; }
 .wheel-orbit-two { width: 94%; border-style: dashed; border-color: #ced8ca; }
 .wheel-center { position: absolute; top: 50%; left: 50%; display: flex; width: 35%; height: 35%; flex-direction: column; align-items: center; justify-content: center; gap: 7px; transform: translate(-50%, -50%); border: 1px solid #dae2d7; border-radius: 50%; background: #f5f7f0; box-shadow: 0 12px 35px #3e523515; }
-.wheel-center .brand-mark { width: 29px; height: 32px; }
 .wheel-center b { color: #294233; font-family: var(--display); font-size: 13px; letter-spacing: 1px; }
 .wheel-center small { color: #839083; font-family: var(--mono); font-size: 6px; letter-spacing: .8px; }
 .wheel-node { position: absolute; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 10px 12px; color: #45624a; border: 1px solid #d9e2d4; border-radius: 5px; background: #f8f9f4; box-shadow: 0 8px 18px #53624a0d; font-size: 9px; font-weight: 600; white-space: nowrap; }
@@ -359,9 +356,6 @@ button { color: inherit; }
 .phone-notch { position: absolute; top: 8px; left: 50%; width: 68px; height: 13px; transform: translateX(-50%); border-radius: 0 0 9px 9px; background: #152a22; }
 .phone-status { display: flex; justify-content: space-between; margin: 5px 0 17px; color: #314b39; font-size: 7px; font-weight: 700; }
 .phone-brand { display: flex; align-items: center; gap: 7px; color: #294233; }
-.phone-brand .brand-mark { width: 23px; height: 26px; }
-.phone-brand .brand-mark::before { width: 15px; height: 18px; }
-.phone-brand .brand-mark > span { height: 11px; }
 .phone-brand b { font-family: var(--display); font-size: 11px; letter-spacing: .7px; }
 .phone-brand b span { color: #77915e; }
 .phone-avatar { display: grid; width: 23px; height: 23px; margin-left: auto; place-items: center; color: #456047; border-radius: 50%; background: #e1ead9; font-size: 9px; }
@@ -403,9 +397,7 @@ button { color: inherit; }
 .final-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 23px; margin-top: 23px; }
 .final-actions .button-dark { background: #244832; }
 .final-emblem { position: relative; display: grid; width: 220px; height: 220px; flex: 0 0 auto; place-items: center; margin-right: 56px; border-radius: 50%; background: #e8efe0; box-shadow: 0 15px 40px #506d4515; }
-.final-emblem .brand-mark { z-index: 2; width: 62px; height: 71px; filter: drop-shadow(0 5px 8px #60814f30); }
-.final-emblem .brand-mark::before { width: 40px; height: 50px; border-width: 2px; }
-.final-emblem .brand-mark > span { width: 3px; height: 27px; }
+.final-emblem .brand-logo { z-index: 2; width: 142px; height: 142px; border-radius: 22px; filter: drop-shadow(0 5px 8px #60814f30); }
 .emblem-orbit { position: absolute; width: 142px; height: 142px; border: 1px solid #b9cbb0; border-radius: 50%; }
 .emblem-orbit-two { width: 185px; height: 185px; border-style: dashed; }
 .emblem-dot { position: absolute; top: 29px; right: 31px; width: 11px; height: 11px; border: 2px solid #e7efde; border-radius: 50%; background: #77936b; }
@@ -425,8 +417,6 @@ button { color: inherit; }
 /* The light editorial hero follows the visual direction in the supplied reference. */
 .site-header { color: #17231d; background: rgba(255, 255, 255, .96); border-bottom-color: #eceee9; }
 .site-header .brand-name { color: #17231d; }
-.site-header .brand-mark::before { border-color: #244633; }
-.site-header .brand-mark > span { background: #214431; }
 .site-header .brand-tagline { color: #78837b; border-left-color: #e4e7e1; }
 .site-header .main-nav a { color: #525b55; }
 .site-header .main-nav a:hover, .site-header .main-nav a:focus-visible { color: #1d3426; }
@@ -567,7 +557,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #94bf5d; outline-offs
   .phone-float-top { right: -20px; }
   .phone-float-bottom { left: -25px; }
   .final-emblem { width: 165px; height: 165px; margin-right: 5px; }
-  .final-emblem .brand-mark { width: 51px; height: 58px; }
+  .final-emblem .brand-logo { width: 116px; height: 116px; }
   .emblem-orbit { width: 112px; height: 112px; }
   .emblem-orbit-two { width: 148px; height: 148px; }
   .emblem-dot { top: 19px; right: 22px; }
@@ -932,7 +922,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #94bf5d; outline-offs
 .prototype-list-intro { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
 .prototype-list-intro > span { color: #778777; font-family: var(--mono); font-size: 8px; letter-spacing: 1px; }
 .prototype-list-intro p { margin: 0; color: #758075; font-size: 9px; }
-.prototype-link { display: grid; min-height: 64px; grid-template-columns: 25px 34px 1fr 16px; align-items: center; gap: 10px; padding: 9px 12px; border: 1px solid #e0e6db; border-radius: 7px; background: #fbfcf8; transition: border-color .2s, background .2s, transform .2s, box-shadow .2s; }
+.prototype-link { display: grid; width: 100%; min-height: 64px; grid-template-columns: 25px 34px 1fr 16px; align-items: center; gap: 10px; padding: 9px 12px; color: inherit; border: 1px solid #e0e6db; border-radius: 7px; appearance: none; background: #fbfcf8; font: inherit; text-align: left; cursor: pointer; transition: border-color .2s, background .2s, transform .2s, box-shadow .2s; }
 .prototype-link:hover { transform: translateX(3px); border-color: #a6b99a; box-shadow: 0 8px 20px #2842290b; }
 .prototype-link-active { border-color: #6f986c; background: #e8f0e1; box-shadow: inset 3px 0 #578357; }
 .prototype-link-number { align-self: start; padding-top: 4px; color: #859387; font-family: var(--mono); font-size: 8px; }
@@ -951,13 +941,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid #94bf5d; outline-offs
 .prototype-preview-topline { position: absolute; z-index: 2; top: 17px; right: 20px; left: 20px; display: flex; justify-content: space-between; color: #788679; font-family: var(--mono); font-size: 7px; letter-spacing: .9px; }
 .prototype-device-shell { position: relative; z-index: 1; width: min(78%, 330px); height: 590px; flex: 0 0 auto; padding: 7px; border: 1px solid #53665a; border-radius: 36px; background: #13251d; box-shadow: 0 25px 65px #1c33252f, 0 5px 14px #1c33251a; }
 .prototype-device-camera { position: absolute; z-index: 3; top: 12px; left: 50%; width: 68px; height: 15px; transform: translateX(-50%); border-radius: 0 0 10px 10px; background: #13251d; }
+.prototype-screen-image { position: relative; display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 29px; background: #fbfaf0; animation: prototype-screen-in .38s ease-out both; }
 .prototype-screen { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 29px; background: #fbfaf0; color: #193c2f; animation: prototype-screen-in .38s ease-out both; }
 .prototype-status { position: relative; z-index: 2; display: flex; height: 24px; align-items: center; justify-content: space-between; padding: 0 13px; color: #293c32; background: #fbfaf0; font-size: 7px; font-weight: 700; }
 .prototype-appbar { display: flex; height: 37px; align-items: center; justify-content: space-between; padding: 0 12px; }
 .prototype-brand { display: inline-flex; align-items: center; gap: 6px; }
-.prototype-brand .brand-mark { width: 20px; height: 23px; }
-.prototype-brand .brand-mark::before { width: 13px; height: 17px; }
-.prototype-brand .brand-mark > span { height: 10px; }
 .prototype-brand b { color: #123d2d; font-family: var(--display); font-size: 11px; font-weight: 700; letter-spacing: .45px; }
 .prototype-brand b span { color: #e88735; }
 .prototype-avatar { display: grid; width: 23px; height: 23px; place-items: center; color: #22563d; border-radius: 50%; background: #e3edda; font-size: 8px; }
@@ -1053,9 +1041,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid #94bf5d; outline-offs
 .prototype-login-content { padding-inline: 10px; }
 .prototype-auth-logo { display: flex; justify-content: center; margin-bottom: 8px; }
 .prototype-brand-large { flex-direction: column; gap: 5px; }
-.prototype-brand-large .brand-mark { width: 58px; height: 67px; }
-.prototype-brand-large .brand-mark::before { width: 38px; height: 49px; }
-.prototype-brand-large .brand-mark > span { height: 27px; width: 3px; }
 .prototype-brand-large b { font-size: 24px; letter-spacing: 1px; }
 .prototype-login-content h3 { margin-top: 0; }
 .prototype-forgot { align-self: flex-end; margin: 0 3px 3px; color: #de7a30; font-size: 7px; }
